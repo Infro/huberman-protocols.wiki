@@ -1,0 +1,6 @@
+* Welcome to the Huberman Protocols wiki!
+
+TODO: Find git way of syncing (maybe check out freenet's wiki ci/cd)
+TODO: Automate transcription of Podcasts with links to specific timing to go to media position on click.
+TODO: Find how to use speechrecognitionengine to train on huberman's voice syncable on git
+TODO: Prioritize episodes (maybe based upon personal interest and conceptual overlap.
